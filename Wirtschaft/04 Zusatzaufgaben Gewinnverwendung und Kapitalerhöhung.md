@@ -2,7 +2,7 @@
 
 Zurück zu [[00 Start]]
 
-Aufgaben 51.03, 51.05 und 51.12 (Zusatzaufgaben vom 23.10.2026). Das Aufgabenblatt selbst ist nicht im Vault, weil das Repository öffentlich ist.
+Aufgaben 51.03, 51.05 und 51.12 (Zusatzaufgaben vom 23.10.2026).
 
 ## Die Regeln, die man immer braucht
 - **Gesetzliche Gewinnreserve:** 5 % des **Jahresgewinns**, bis die gesetzlichen Reserven zusammen 50 % des Aktienkapitals erreichen (Art. 672 OR). Es zählt nur der Jahresgewinn, nicht der alte Gewinnvortrag.

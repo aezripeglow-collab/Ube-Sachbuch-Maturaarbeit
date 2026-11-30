@@ -1,6 +1,6 @@
 # Macro 13–18 – Mock Test
 
-Probeprüfung zu Makroökonomie, Kapitel 13–18 (Oxford IB Economics), erstellt am 30.11.2026 aus meinen Lernnotizen «Macro 13–18 learning notes». Die PDF selbst liegt nicht im Vault, weil das Repository öffentlich ist.
+Probeprüfung zu Makroökonomie, Kapitel 13–18 (Oxford IB Economics), erstellt am 30.11.2026 aus meinen Lernnotizen [[Macro 13–18 learning notes.pdf]] (in `Unterlagen/`).
 
 - **Interaktive Version** (korrigiert A und B selbst, Timer, Note): https://claude.ai/artifact/NBmchn11gtDBBFZHpiUEN7
 - 71 Punkte, 75 Minuten: A Multiple Choice (16), B Rechnungen (20), C Erklären (2 × 10), D Diskutieren (15)
