@@ -13,5 +13,9 @@ Startpunkt für alles rund um Wirtschaft und Recht (Kantonsschule Baden).
 
 ## Makroökonomie: Kapitel 13–18 (Englisch)
 - Lehrmittel: Oxford IB Economics, Kapitel 13–18 (Wirtschaftsaktivität und BIP, AD, AS, Gleichgewicht, Fiskal- und Geldpolitik mit SNB, Angebotspolitik). Kapitel 19–22 kommen an diesem Test nicht.
-- Lernnotizen: [[Macro 13–18 learning notes.pdf]] (in `Unterlagen/`)
+- **Neue Lernnotizen (Schritt für Schritt, mit Buch abgeglichen):** Ordner `Makro 13–18/`, Startpunkt [[Makro 00 – Start here]]
+  - [[Makro 13 – Economic activity and GDP]] · [[Makro 14 – Aggregate demand]] · [[Makro 15 – Aggregate supply]] · [[Makro 16 – Macroeconomic equilibrium]]
+  - [[Makro 17a – Fiscal policy]] · [[Makro 17b – Monetary policy and the SNB]] · [[Makro 18 – Supply-side policies]]
+  - [[Makro 99 – Exam kit and glossary]]: Formeln, Diagramm-Checkliste, Fallen, Glossar Englisch–Deutsch
+- Alte Lernnotizen: [[Macro 13–18 learning notes.pdf]] (in `Unterlagen/`). Das Buch (PDF, 175 MB) ist zu gross für GitHub und liegt nicht im Vault.
 - [[05 Macro 13–18 – Mock Test]]: Probeprüfung mit 71 Punkten und Lösungen; interaktive Version: https://claude.ai/artifact/NBmchn11gtDBBFZHpiUEN7
