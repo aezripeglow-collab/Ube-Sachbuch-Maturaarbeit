@@ -33,3 +33,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 ## Erklärweise, die funktioniert
 - Ein kleiner Schritt nach dem anderen, sofort eine kurze Übung, dann prüfen.
 - Lange Erklärungen mit vielen Formeln auf einmal sind zu viel.
+
+## Vorbereitung Prüfung 8.12.2026 (ab 4.12.2026)
+- Start: Aufwärmen mit der Potenzregel, auch mit negativen Exponenten ($\frac1x = x^{-1}$).

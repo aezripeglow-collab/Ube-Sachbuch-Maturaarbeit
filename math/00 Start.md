@@ -2,7 +2,13 @@
 
 Startpunkt für alles rund um Mathematik (Klasse G4 / MAT_G23f, Lehrer: T. Turini, Kantonsschule Baden).
 
-## Aktuelles Thema: Differential Calculus 2
+## Nächste Prüfung: Dienstag, 8.12.2026
+- Stoff: Skript «Differential Calculus 2» (Kapitel 1–5, siehe unten) **und** ein Skript über **Integrale** (bringt Aezri später).
+- Noch klären: Taschenrechner und Formelbuch erlaubt?
+- Lernzeit: Freitag 4.12., Samstag 5.12., Sonntag 6.12. (Arbeit 11–19 Uhr, also nur morgens und abends), Montag 7.12.
+- Lernweise: Claude gibt zuerst eine Aufgabe aus dem Skript, Aezri findet die Regel selbst heraus. Bei einem Fehler erklärt Claude die Regel.
+
+## Kurztest vom 16.11.2026: Differential Calculus 2
 - Kurztest: **Montag, 16.11.2026**
 - **Online** in Safe Exam Browser → Laptop/Tablet mitnehmen, SEB vorher auf die neuste Version aktualisieren.
 - **Kein Taschenrechner, kein Formelbuch.** Es geht vor allem um Konzepte und Ableitungen.
