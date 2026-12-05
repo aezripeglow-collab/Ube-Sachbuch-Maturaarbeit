@@ -65,3 +65,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ Extrema von $x^3-12x$: beide Lösungen $\pm2$ gefunden, mit $f''$ richtig: Hochpunkt $(-2,16)$, Tiefpunkt $(2,-16)$
 - Wendepunkt: ❌ $(1,-11)$ statt $f''=0$ zu benutzen, danach $x$ richtig, aber $2^3$ vergessen ($-24$ statt $-16$) → Potenzen einzeln ausrechnen
 - Schnittwinkel (Skript Ex. 1j): ✅ Schnittpunkt $(1,1)$, Steigungen $2$ und $-2$; ❌ Winkel 0: $\tan^{-1}(-2)=-63.4°$ (negativ!), Differenz $126.9°$, spitzer Winkel $53.1°$
+- Schnittwinkel: ❌ $x^2$/$x$ → 90° statt $63.4°-45°=18.4°$; ✅ $x^2$/$-x+2$ → $108.4°$ (spitzer Winkel $71.6°$ noch nicht selbst gebildet)
+- Merken: bei Schnittwinkeln immer alle drei Schritte aufschreiben
