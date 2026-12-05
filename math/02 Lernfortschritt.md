@@ -46,3 +46,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ $x^{5/2}\to\frac52x^{3/2}$ (Brüche minus 1 jetzt richtig)
 - ❌→✅ Produkt- mit Faktorregel verwechselt; nach Erklärung mit Tabelle: $3x^2\sin x\to6x\sin x+3x^2\cos x$
 - Merken: Faktorregel nur bei *Zahl* mal Funktion; stecken in beiden Teilen $x$, dann Produktregel
+- ✅ Kettenregel selbst gefunden: $\sin(x^3)\to3x^2\cos(x^3)$; $\cos(4x)$ richtig gedacht, aber als „4 −sin(4x)“ geschrieben → $-4\sin(4x)$
+- ❌ $\tan(x^3)$: innere Ableitung $3x^2$ vergessen
+- ❌ $\tan^3(x)=(\tan x)^3$: aussen/innen verwechselt; richtig $3\tan^2x\cdot\frac1{\cos^2x}$
