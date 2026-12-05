@@ -54,3 +54,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ❌ $\cos(x^2)\to-2\sin(x^2)$ ($x$ vergessen), $\sin^2x\to2\sin x$ (innere Ableitung vergessen)
 - ✅ Mit Vorlage „Aussen / Innen / Antwort“: $\sin(x^4)\to4x^3\cos(x^4)$, $\cos^2x$ richtig gedacht → $-2\sin x\cos x$
 - Merken: Vorlage „Aussen / Innen / Antwort“ hilft. Minus immer in Klammern: $2\cos x\cdot(-\sin x)$
+- ✅ $5^x\to\ln(5)\,5^x$; ❌ $e^{4x-1}$ innere Ableitung vergessen, danach ✅ $e^{x^2}\to2xe^{x^2}$, $e^{-3x}\to-3e^{-3x}$
+- ✅ Produkt + Kette kombiniert: $e^x\sin x$ und $x^2e^{\sin x}\to2xe^{\sin x}+x^2\cos x\,e^{\sin x}$ (Skript Ex. 12)
