@@ -58,3 +58,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ Produkt + Kette kombiniert: $e^x\sin x$ und $x^2e^{\sin x}\to2xe^{\sin x}+x^2\cos x\,e^{\sin x}$ (Skript Ex. 12)
 - ✅ $\ln(\square)\to\frac{\square'}{\square}$: $\ln(x^3+2x)$ (Klammern oben vergessen), ❌ $\ln(e^x)\to e^x$ statt 1, danach ✅ $\ln(\sin x)$, $\ln(x^2-4)$
 - Kapitel 1–4 (Ableitungsregeln) am 5.12. abends durch → weiter mit Kapitel 5 (Anwendungen)
+- Tangente: ❌ Ableitung nicht eingesetzt (Steigung muss eine Zahl sein), ❌ $e^0=0$ statt 1, danach ✅ $x^2$ bei $x=3$ → $t(x)=6x-9$
+- Merken: $a=f'(x_0)$ ist eine **Zahl**; alles hoch 0 ist 1
