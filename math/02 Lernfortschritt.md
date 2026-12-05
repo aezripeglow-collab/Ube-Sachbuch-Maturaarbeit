@@ -56,3 +56,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Merken: Vorlage „Aussen / Innen / Antwort“ hilft. Minus immer in Klammern: $2\cos x\cdot(-\sin x)$
 - ✅ $5^x\to\ln(5)\,5^x$; ❌ $e^{4x-1}$ innere Ableitung vergessen, danach ✅ $e^{x^2}\to2xe^{x^2}$, $e^{-3x}\to-3e^{-3x}$
 - ✅ Produkt + Kette kombiniert: $e^x\sin x$ und $x^2e^{\sin x}\to2xe^{\sin x}+x^2\cos x\,e^{\sin x}$ (Skript Ex. 12)
+- ✅ $\ln(\square)\to\frac{\square'}{\square}$: $\ln(x^3+2x)$ (Klammern oben vergessen), ❌ $\ln(e^x)\to e^x$ statt 1, danach ✅ $\ln(\sin x)$, $\ln(x^2-4)$
+- Kapitel 1–4 (Ableitungsregeln) am 5.12. abends durch → weiter mit Kapitel 5 (Anwendungen)
