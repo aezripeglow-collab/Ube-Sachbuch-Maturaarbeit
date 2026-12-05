@@ -63,3 +63,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Stationärer Punkt ($f'=0$, Skript Ex. 18): ❌ $a=\frac52$, ❌ $a\cdot x\to a\cdot x$ statt $a$ (gleicher Fehler wie $-2x$), danach ✅ $x^3+ax$ bei $x=2$ → $a=-12$
 - Merken: Parameter wie $a$ wie eine Zahl behandeln
 - ✅ Extrema von $x^3-12x$: beide Lösungen $\pm2$ gefunden, mit $f''$ richtig: Hochpunkt $(-2,16)$, Tiefpunkt $(2,-16)$
+- Wendepunkt: ❌ $(1,-11)$ statt $f''=0$ zu benutzen, danach $x$ richtig, aber $2^3$ vergessen ($-24$ statt $-16$) → Potenzen einzeln ausrechnen
+- Schnittwinkel (Skript Ex. 1j): ✅ Schnittpunkt $(1,1)$, Steigungen $2$ und $-2$; ❌ Winkel 0: $\tan^{-1}(-2)=-63.4°$ (negativ!), Differenz $126.9°$, spitzer Winkel $53.1°$
