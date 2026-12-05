@@ -49,3 +49,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ Kettenregel selbst gefunden: $\sin(x^3)\to3x^2\cos(x^3)$; $\cos(4x)$ richtig gedacht, aber als „4 −sin(4x)“ geschrieben → $-4\sin(4x)$
 - ❌ $\tan(x^3)$: innere Ableitung $3x^2$ vergessen
 - ❌ $\tan^3(x)=(\tan x)^3$: aussen/innen verwechselt; richtig $3\tan^2x\cdot\frac1{\cos^2x}$
+- ❌ $\cos(x^2)$, $\sin^2x$: wieder innere Ableitung vergessen
+- ✅ Mit Vorlage (Aussen / Innen / Antwort): $\sin(x^4)\to4x^3\cos(x^4)$, $\cos^2x\to2\cos x\cdot(-\sin x)=-2\sin x\cos x$ (nur Klammern beim Minus vergessen) → Vorlage hilft!
