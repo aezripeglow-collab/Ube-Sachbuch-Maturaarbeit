@@ -62,3 +62,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Merken: $a=f'(x_0)$ ist eine **Zahl**; alles hoch 0 ist 1
 - Stationärer Punkt ($f'=0$, Skript Ex. 18): ❌ $a=\frac52$, ❌ $a\cdot x\to a\cdot x$ statt $a$ (gleicher Fehler wie $-2x$), danach ✅ $x^3+ax$ bei $x=2$ → $a=-12$
 - Merken: Parameter wie $a$ wie eine Zahl behandeln
+- ✅ Extrema von $x^3-12x$: beide Lösungen $\pm2$ gefunden, mit $f''$ richtig: Hochpunkt $(-2,16)$, Tiefpunkt $(2,-16)$
