@@ -67,3 +67,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Schnittwinkel (Skript Ex. 1j): ✅ Schnittpunkt $(1,1)$, Steigungen $2$ und $-2$; ❌ Winkel 0: $\tan^{-1}(-2)=-63.4°$ (negativ!), Differenz $126.9°$, spitzer Winkel $53.1°$
 - Schnittwinkel: ❌ $x^2$/$x$ → 90° statt $63.4°-45°=18.4°$; ✅ $x^2$/$-x+2$ → $108.4°$ (spitzer Winkel $71.6°$ noch nicht selbst gebildet)
 - Merken: bei Schnittwinkeln immer alle drei Schritte aufschreiben
+- ✅ Extremalproblem Bauer (Skript Ex. 1l): $x=10$, $y=20$; Kosten zuerst $25x$ statt $20x$ zusammengezählt, Ableitung $\frac{2000}x\to-\frac{2000}{x^2}$ selbst richtig ✅
