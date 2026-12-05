@@ -39,3 +39,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - 05.12.2026: Potenzregel $n\,x^{n-1}$ selbst gefunden ✅, $x^7\to7x^6$ ✅
 - ❌ $-2x$ abgeleitet als $-x$ statt $-2$ (Faktor bleibt, $x\to1$)
 - ❌ $x^{-1}\to\frac1{x^2}$: Minuszeichen verloren, richtig ist $-x^{-2}=-\frac1{x^2}$
+- ✅ $6x^2-5x+1\to12x-5$
+- ❌ $\sqrt x\to\frac12x^{1/4}$: Exponent multipliziert statt minus 1 gerechnet; richtig $\frac12x^{-1/2}=\frac1{2\sqrt x}$
