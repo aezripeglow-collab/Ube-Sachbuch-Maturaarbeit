@@ -60,3 +60,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Kapitel 1–4 (Ableitungsregeln) am 5.12. abends durch → weiter mit Kapitel 5 (Anwendungen)
 - Tangente: ❌ Ableitung nicht eingesetzt (Steigung muss eine Zahl sein), ❌ $e^0=0$ statt 1, danach ✅ $x^2$ bei $x=3$ → $t(x)=6x-9$
 - Merken: $a=f'(x_0)$ ist eine **Zahl**; alles hoch 0 ist 1
+- Stationärer Punkt ($f'=0$, Skript Ex. 18): ❌ $a=\frac52$, ❌ $a\cdot x\to a\cdot x$ statt $a$ (gleicher Fehler wie $-2x$), danach ✅ $x^3+ax$ bei $x=2$ → $a=-12$
+- Merken: Parameter wie $a$ wie eine Zahl behandeln
