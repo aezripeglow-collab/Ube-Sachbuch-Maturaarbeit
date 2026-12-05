@@ -41,3 +41,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ❌ $x^{-1}\to\frac1{x^2}$: Minuszeichen verloren, richtig ist $-x^{-2}=-\frac1{x^2}$
 - ✅ $6x^2-5x+1\to12x-5$
 - ❌ $\sqrt x\to\frac12x^{1/4}$: Exponent multipliziert statt minus 1 gerechnet; richtig $\frac12x^{-1/2}=\frac1{2\sqrt x}$
+- ❌ $x^{3/2}\to\frac32x^{-1/2}$: falsch subtrahiert, $\frac32-1=\frac12$, richtig $\frac32\sqrt x$ → Brüche minus 1 nochmals üben
+- ✅ 1.–4. Ableitung von $\sin x$: $\cos,\,-\sin,\,-\cos,\,\sin$ (Zyklus von 4)
