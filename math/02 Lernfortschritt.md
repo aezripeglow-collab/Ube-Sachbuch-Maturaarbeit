@@ -51,3 +51,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ❌ $\tan^3(x)=(\tan x)^3$: aussen/innen verwechselt; richtig $3\tan^2x\cdot\frac1{\cos^2x}$
 - ❌ $\cos(x^2)$, $\sin^2x$: wieder innere Ableitung vergessen
 - ✅ Mit Vorlage (Aussen / Innen / Antwort): $\sin(x^4)\to4x^3\cos(x^4)$, $\cos^2x\to2\cos x\cdot(-\sin x)=-2\sin x\cos x$ (nur Klammern beim Minus vergessen) → Vorlage hilft!
+- ❌ $\cos(x^2)\to-2\sin(x^2)$ ($x$ vergessen), $\sin^2x\to2\sin x$ (innere Ableitung vergessen)
+- ✅ Mit Vorlage „Aussen / Innen / Antwort“: $\sin(x^4)\to4x^3\cos(x^4)$, $\cos^2x$ richtig gedacht → $-2\sin x\cos x$
+- Merken: Vorlage „Aussen / Innen / Antwort“ hilft. Minus immer in Klammern: $2\cos x\cdot(-\sin x)$
