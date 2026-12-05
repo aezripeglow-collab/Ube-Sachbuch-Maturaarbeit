@@ -71,3 +71,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ Quotientenregel $\frac{e^x}{x}\to\frac{e^x x-e^x}{x^2}$ (Klammern um ganzen Zähler)
 - Kurvendiskussion $\frac{e^x}{x}$ (Skript Ex. 21): ❌ Definitionslücke bei 1 statt 0 (Nenner von $f$, nicht Zähler von $f'$ anschauen), ✅ Verhalten im Unendlichen, ✅ Extremum $(1,e)\approx(1,\,2.7)$
 - Stand 5.12., 20:35: noch offen Funktionsgleichungen bestimmen (Skript Ex. 1n, 22, 24), Ex. 16, Beweise, Integrale
+- Nächste Einheit: Sonntag 6.12. nach der Arbeit (ab 19 Uhr): Aufwärmen mit Schwachstellen, dann Funktionsgleichungen bestimmen
