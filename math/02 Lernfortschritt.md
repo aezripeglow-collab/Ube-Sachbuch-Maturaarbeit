@@ -36,3 +36,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 
 ## Vorbereitung Prüfung 8.12.2026 (ab 4.12.2026)
 - Start: Aufwärmen mit der Potenzregel, auch mit negativen Exponenten ($\frac1x = x^{-1}$).
+- 05.12.2026: Potenzregel $n\,x^{n-1}$ selbst gefunden ✅, $x^7\to7x^6$ ✅
+- ❌ $-2x$ abgeleitet als $-x$ statt $-2$ (Faktor bleibt, $x\to1$)
+- ❌ $x^{-1}\to\frac1{x^2}$: Minuszeichen verloren, richtig ist $-x^{-2}=-\frac1{x^2}$
