@@ -68,3 +68,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Schnittwinkel: ❌ $x^2$/$x$ → 90° statt $63.4°-45°=18.4°$; ✅ $x^2$/$-x+2$ → $108.4°$ (spitzer Winkel $71.6°$ noch nicht selbst gebildet)
 - Merken: bei Schnittwinkeln immer alle drei Schritte aufschreiben
 - ✅ Extremalproblem Bauer (Skript Ex. 1l): $x=10$, $y=20$; Kosten zuerst $25x$ statt $20x$ zusammengezählt, Ableitung $\frac{2000}x\to-\frac{2000}{x^2}$ selbst richtig ✅
+- ✅ Quotientenregel $\frac{e^x}{x}\to\frac{e^x x-e^x}{x^2}$ (Klammern um ganzen Zähler)
+- Kurvendiskussion $\frac{e^x}{x}$ (Skript Ex. 21): ❌ Definitionslücke bei 1 statt 0 (Nenner von $f$, nicht Zähler von $f'$ anschauen), ✅ Verhalten im Unendlichen, ✅ Extremum $(1,e)\approx(1,\,2.7)$
+- Stand 5.12., 20:35: noch offen Funktionsgleichungen bestimmen (Skript Ex. 1n, 22, 24), Ex. 16, Beweise, Integrale
