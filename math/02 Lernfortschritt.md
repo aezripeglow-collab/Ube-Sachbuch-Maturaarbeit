@@ -81,3 +81,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Skript Ex. 22 ($(x^2+b)e^{ax}$): ❌ Klammern vergessen, $f'=0$ statt $f'=6e$ gesetzt; Lösung $b=-9$, $a=\frac13$
 - Nachübung $(x+b)e^{ax}$: $b=-2$ ✅, Ableitung ✅, beim Einsetzen $A'=1$ verwechselt → nach Erklärung verstanden, $a=1$
 - Merken: $e^{\dots}=e^{\dots}$ → Exponenten gleichsetzen; $e^a=1$ → $a=0$ (nicht 1)
+- ✅ Skript Ex. 16: Tangente an $e^x\ln x$ in der Nullstelle → $t(x)=ex-e$ (ganz selbst gelöst; nur $f'(1)$ statt $f(1)$ hinschreiben)
