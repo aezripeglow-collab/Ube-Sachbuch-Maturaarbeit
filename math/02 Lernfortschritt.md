@@ -77,3 +77,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Sonntag ausgefallen. Ziel: Note 5 oder besser.
 - Plan: Ableitungs-Drill (Schwachstellen) → Funktionsgleichungen bestimmen → gemischte Prüfungsaufgaben → Integrale (falls Skript da)
 - ✅ Drill: $3x^2-7x+2$, $e^{5x^2}$, $\cos(3x^2)$, $x^3\ln x$ alle richtig (nur noch vereinfachen: $x^3\cdot\frac1x=x^2$)
+- Funktionsgleichungen: ✅ Bedingungen übersetzt (Punkt → $f(x)=y$, Extremum → $f'=0$, Wendepunkt → $f''=0$, Steigung → $f'=m$); ❌ beim ersten Gleichungssystem $f'(1)$ falsch eingesetzt, danach ✅ Hochpunkt $(2,4)$ → $a=-1$, $b=4$
