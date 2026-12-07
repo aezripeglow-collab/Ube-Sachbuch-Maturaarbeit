@@ -3,7 +3,7 @@
 Startpunkt für alles rund um Mathematik (Klasse G4 / MAT_G23f, Lehrer: T. Turini, Kantonsschule Baden).
 
 ## Nächste Prüfung: Dienstag, 8.12.2026
-- Stoff: Skript «Differential Calculus 2» (Kapitel 1–5, siehe unten) **und** ein Skript über **Integrale** (bringt Aezri später).
+- Stoff: Skript «Differential Calculus 2» (Kapitel 1–5, siehe unten) Laut Aezri kommen **keine Integrale** (Stand 7.12.).
 - Noch klären: Taschenrechner und Formelbuch erlaubt?
 - Lernzeit: Freitag 4.12., Samstag 5.12., Sonntag 6.12. (Arbeit 10–19 Uhr, Lernen erst nach der Arbeit), Montag 7.12.
 - Lernweise: Claude gibt zuerst eine Aufgabe aus dem Skript, Aezri findet die Regel selbst heraus. Bei einem Fehler erklärt Claude die Regel.
