@@ -78,3 +78,6 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Plan: Ableitungs-Drill (Schwachstellen) → Funktionsgleichungen bestimmen → gemischte Prüfungsaufgaben → Integrale (falls Skript da)
 - ✅ Drill: $3x^2-7x+2$, $e^{5x^2}$, $\cos(3x^2)$, $x^3\ln x$ alle richtig (nur noch vereinfachen: $x^3\cdot\frac1x=x^2$)
 - Funktionsgleichungen: ✅ Bedingungen übersetzt (Punkt → $f(x)=y$, Extremum → $f'=0$, Wendepunkt → $f''=0$, Steigung → $f'=m$); ❌ beim ersten Gleichungssystem $f'(1)$ falsch eingesetzt, danach ✅ Hochpunkt $(2,4)$ → $a=-1$, $b=4$
+- Skript Ex. 22 ($(x^2+b)e^{ax}$): ❌ Klammern vergessen, $f'=0$ statt $f'=6e$ gesetzt; Lösung $b=-9$, $a=\frac13$
+- Nachübung $(x+b)e^{ax}$: $b=-2$ ✅, Ableitung ✅, beim Einsetzen $A'=1$ verwechselt → nach Erklärung verstanden, $a=1$
+- Merken: $e^{\dots}=e^{\dots}$ → Exponenten gleichsetzen; $e^a=1$ → $a=0$ (nicht 1)
