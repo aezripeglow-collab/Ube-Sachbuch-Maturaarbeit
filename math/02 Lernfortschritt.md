@@ -85,3 +85,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - ✅ Skript Bsp. 5.2: Rechteck unter $e^{-2x}$ → $P=(\frac12,e^{-1})$; Ableitung richtig, beim Nullsetzen $e^{-2x}$ ausklammern üben
 - Kurvendiskussion $5(x+1)e^{-x}$ (Skript Ex. 27): ✅ $D=\mathbb R$, Nullstelle $-1$; ❌ $f(0)=-5$ statt 5, ❌ $x\to-\infty$: $+\infty$ statt $-\infty$ (Vorzeichen mit $x=-10$ prüfen); ❌ Minus vor Klammer beim Ausklammern; ✅ Hochpunkt $(0,5)$ nach Erklärung, ✅ Wendepunkt $(1,\frac{10}e)$ selbst
 - Merken: Minus vor Klammer dreht alle Vorzeichen; $2x-(x-4)=x+4$ (nicht multiplizieren)
+- Mini-Prüfung 7.12., 23 Uhr: ✅ $x^2e^{3x}$; ❌ $\ln(x^2+1)\to\frac1{2x}$ statt $\frac{2x}{x^2+1}$; ❌ Tangente $x^3$ bei 1: $b$ falsch ($y=1$ vergessen), richtig $3x-2$; ½ Extrema $x^3-3x$: nur $(1,-2)$, $(-1,2)$ Hochpunkt vergessen; ❌ Funktionsgleichung: „+1“ in $f(1)$ vergessen, richtig $a=2$, $b=-4$
+- Fazit: Methoden sitzen, Punkte gehen durch Flüchtigkeitsfehler verloren → an der Prüfung Zwischenschritte hinschreiben und Probe machen
