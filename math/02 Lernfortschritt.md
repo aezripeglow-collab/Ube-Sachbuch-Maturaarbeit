@@ -82,3 +82,4 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Nachübung $(x+b)e^{ax}$: $b=-2$ ✅, Ableitung ✅, beim Einsetzen $A'=1$ verwechselt → nach Erklärung verstanden, $a=1$
 - Merken: $e^{\dots}=e^{\dots}$ → Exponenten gleichsetzen; $e^a=1$ → $a=0$ (nicht 1)
 - ✅ Skript Ex. 16: Tangente an $e^x\ln x$ in der Nullstelle → $t(x)=ex-e$ (ganz selbst gelöst; nur $f'(1)$ statt $f(1)$ hinschreiben)
+- ✅ Skript Bsp. 5.2: Rechteck unter $e^{-2x}$ → $P=(\frac12,e^{-1})$; Ableitung richtig, beim Nullsetzen $e^{-2x}$ ausklammern üben
