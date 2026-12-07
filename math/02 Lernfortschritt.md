@@ -83,3 +83,5 @@ Zurück zu [[00 Start]] · Zusammenfassung: [[01 Differential Calculus 2 – Sho
 - Merken: $e^{\dots}=e^{\dots}$ → Exponenten gleichsetzen; $e^a=1$ → $a=0$ (nicht 1)
 - ✅ Skript Ex. 16: Tangente an $e^x\ln x$ in der Nullstelle → $t(x)=ex-e$ (ganz selbst gelöst; nur $f'(1)$ statt $f(1)$ hinschreiben)
 - ✅ Skript Bsp. 5.2: Rechteck unter $e^{-2x}$ → $P=(\frac12,e^{-1})$; Ableitung richtig, beim Nullsetzen $e^{-2x}$ ausklammern üben
+- Kurvendiskussion $5(x+1)e^{-x}$ (Skript Ex. 27): ✅ $D=\mathbb R$, Nullstelle $-1$; ❌ $f(0)=-5$ statt 5, ❌ $x\to-\infty$: $+\infty$ statt $-\infty$ (Vorzeichen mit $x=-10$ prüfen); ❌ Minus vor Klammer beim Ausklammern; ✅ Hochpunkt $(0,5)$ nach Erklärung, ✅ Wendepunkt $(1,\frac{10}e)$ selbst
+- Merken: Minus vor Klammer dreht alle Vorzeichen; $2x-(x-4)=x+4$ (nicht multiplizieren)
